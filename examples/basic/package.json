@@ -12,15 +12,15 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "@react-three/drei": "^10.7.8",
-    "@react-three/fiber": "^9.7.0",
+    "@react-three/drei": "^10.7.9",
+    "@react-three/fiber": "^9.8.2",
     "orbital-engine": "file:../..",
-    "react": "~19.2.8",
-    "react-dom": "~19.2.8",
-    "three": "^0.186.1"
+    "react": "~19.3.1",
+    "react-dom": "~19.3.1",
+    "three": "^0.187.0"
   },
   "devDependencies": {
-    "@types/react": "^19.2.14",
+    "@types/react": "^19.3.2",
     "@types/react-dom": "^19.2.4",
     "@vitejs/plugin-react": "^6.3.0",
     "typescript": "5.9.3",
